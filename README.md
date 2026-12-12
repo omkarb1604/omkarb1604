@@ -22,7 +22,7 @@ Build a synthetic T20 XI from 22 real player profiles and swap a batter or bowle
 
 ### Epidural resting-state EEG analysis in mice
 
-Switch channels in a synthetic mouse EEG recording and watch the dominant frequency move from 8 to 38 Hz. Open your own EDF recording to inspect its voltage trace, frequency spectrum and band powers. The project draws on my work with the Canal Lab studying cortical oscillations and seizure activity in mice.
+The project draws on my work with the Canal Lab studying cortical oscillations and seizure activity in mice.
 
 [Try the EEG viewer](https://omkarb1604.github.io/mouse-epidural-eeg/) · [Code, methods and publications](https://github.com/omkarb1604/mouse-epidural-eeg)
 
