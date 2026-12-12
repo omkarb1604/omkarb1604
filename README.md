@@ -6,7 +6,7 @@ I build tools for exploring cricket data and electrophysiology recordings. The p
 
 Choose a club and follow its scoring over six overs, compare auction spending by role, or inspect missing bowling-speed readings. Every answer comes with its underlying observations. The fictional dataset demonstrates how I approach questions across three local cricket data projects.
 
-[Try Cricket Workbench](https://omkarb1604.github.io/cricket-workbench/) · [Code and architecture](https://github.com/omkarb1604/cricket-workbench)
+[Try Cricket Workbench](https://omkarb1604.github.io/cricket-workbench/) · [Architecture walkthrough](https://omkarb1604.github.io/cricket-workbench/workflow.html)
 
 ### Epidural resting-state EEG analysis in mice
 
