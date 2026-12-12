@@ -1,11 +1,15 @@
 # Omkar Bhatavdekar
 
-I build tools that let people explore the data behind an answer. Two projects I’ve worked on bring that idea to cricket and neuroscience.
+I build tools for exploring cricket data and electrophysiology recordings. Both projects below run in a browser and include sample data you can try immediately.
 
-### [Cricket Workbench](https://github.com/omkarb1604/cricket-workbench)
+### Cricket Workbench
 
-How did a team score its runs, where did its auction budget go, and how complete are its bowling-speed measurements? Explore those questions with fictional clubs and inspect the observations behind each answer. The project also describes how I use Codex to query local cricket datasets.
+Choose a club and follow its scoring over six overs, compare auction spending by role, or inspect missing bowling-speed readings. Every answer comes with its underlying observations. The fictional dataset demonstrates how I approach questions across three local cricket data projects.
 
-### [Resting-state epidural EEG in mice](https://github.com/omkarb1604/mouse-epidural-eeg)
+[Try Cricket Workbench](https://omkarb1604.github.io/cricket-workbench/) · [Code and architecture](https://github.com/omkarb1604/cricket-workbench)
 
-Explore a recording first as a voltage trace and then by frequency. This project grew out of mouse EEG research I coauthored on [mouse electrophysiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC10364582/) and [resting-state electrophysiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC9050957/).
+### Epidural resting-state EEG analysis in mice
+
+Switch channels in a synthetic mouse EEG recording and watch the dominant frequency move from 8 to 38 Hz. Open your own EDF recording to inspect its voltage trace, frequency spectrum and band powers. The project draws on my work with the Canal Lab studying cortical oscillations and seizure activity in mice.
+
+[Try the EEG viewer](https://omkarb1604.github.io/mouse-epidural-eeg/) · [Code, methods and publications](https://github.com/omkarb1604/mouse-epidural-eeg)
