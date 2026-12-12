@@ -4,13 +4,13 @@ I am currently Chief of Staff to the Global CFO of McKinsey. In my free time, I 
 
 ### Cricket Workbench
 
-Choose a club and follow its scoring over six overs, compare auction spending by role, or inspect missing bowling-speed readings. Every answer comes with its underlying observations. The fictional dataset demonstrates how I approach questions across three local cricket data projects.
+I have built a natural language front door based on multiple cricket data sources that I have compiled. This is based on dummy data to explain architecture and design. Real product currently used for personal use only (public release of the product consumed all my token budget in 1 week :( )
 
 [Try Cricket Workbench](https://omkarb1604.github.io/cricket-workbench/) · [Architecture walkthrough](https://omkarb1604.github.io/cricket-workbench/workflow.html)
 
 ### The price of a squad
 
-How much can a franchise spend on a wicketkeeper and still afford a fast bowler later in the auction? Explore rival demand, compare sale-price distributions and test a two-player budget across 1,000 archived auction runs.
+How much can a franchise spend on a wicketkeeper and still afford a fast bowler later in the auction? Explore rival demand, compare sale-price distributions and test a two-player budget across 1,000 archived auction runs. This is based on real work I did with Chennai Super Kings in the IPL during winter of 2021.
 
 [Explore the auction case study](https://omkarb1604.github.io/auction-decision-lab/) · [Project repository](https://github.com/omkarb1604/auction-decision-lab)
 
