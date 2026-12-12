@@ -32,6 +32,12 @@ What happens to a dating pool when some participants pause after matching and ot
 
 [Try the simulator](https://omkarb1604.github.io/public-dating-pool-dynamics/) · [Code and model assumptions](https://github.com/omkarb1604/public-dating-pool-dynamics)
 
+## Other misc stuff
+
+- [Batting and bowling](https://github.com/omkarb1604/misc-analysis#batting-and-bowling) — Babar and Rohit in T20Is (2016–2021), Triple Slash batting metrics (March 2022), and Jitesh Sharma’s IPL scouting report (April 2023).
+- [Cricket calendars and national teams](https://github.com/omkarb1604/misc-analysis#cricket-calendars-and-national-teams) — A proposed cricket calendar (July 2023) and three charts on Pakistan cricket (September 2024 archive).
+- [Education and media](https://github.com/omkarb1604/misc-analysis#education-and-media) — International students in the U.S. (2000/01–2019/20) and Republic TV’s YouTube viewership (2020 focus).
+
 ## Selected writing and research
 
 - [Fielding Independent Wicket Share (FIWS)](https://omkarbhatavdekar.wixsite.com/omkar-bhatavdekar/post/fielding-independent-bowling) — What changes when a bowler keeps taking wickets but starts taking them differently?
