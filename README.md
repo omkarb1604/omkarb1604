@@ -8,6 +8,12 @@ Choose a club and follow its scoring over six overs, compare auction spending by
 
 [Try Cricket Workbench](https://omkarb1604.github.io/cricket-workbench/) · [Architecture walkthrough](https://omkarb1604.github.io/cricket-workbench/workflow.html)
 
+### The price of a squad
+
+How much can a franchise spend on a wicketkeeper and still afford a fast bowler later in the auction? Explore rival demand, compare sale-price distributions and test a two-player budget across 1,000 archived auction runs.
+
+[Explore the auction case study](https://omkarb1604.github.io/auction-decision-lab/) · [Project repository](https://github.com/omkarb1604/auction-decision-lab)
+
 ### T20 Squad Lab
 
 Build a synthetic T20 XI from 22 real player profiles and swap a batter or bowler at the same workload. See how the change affects boundary frequency, wicket rate, dot-ball share and the model’s estimate of season wins.
