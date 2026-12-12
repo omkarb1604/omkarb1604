@@ -14,6 +14,12 @@ Switch channels in a synthetic mouse EEG recording and watch the dominant freque
 
 [Try the EEG viewer](https://omkarb1604.github.io/mouse-epidural-eeg/) · [Code, methods and publications](https://github.com/omkarb1604/mouse-epidural-eeg)
 
+### Public Dating Pool Dynamics
+
+What happens to a dating pool when some participants pause after matching and others become more selective? Change the population, swipe probabilities and feedback rules, then compare match distributions and daily activity in this agent-based simulation.
+
+[Try the simulator](https://omkarb1604.github.io/public-dating-pool-dynamics/) · [Code and model assumptions](https://github.com/omkarb1604/public-dating-pool-dynamics)
+
 ## Selected writing and research
 
 - [Fielding Independent Wicket Share (FIWS)](https://omkarbhatavdekar.wixsite.com/omkar-bhatavdekar/post/fielding-independent-bowling) — What changes when a bowler keeps taking wickets but starts taking them differently?
