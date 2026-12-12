@@ -1,6 +1,6 @@
 # Omkar Bhatavdekar
 
-I build tools for exploring cricket data and electrophysiology recordings. The projects below run in a browser and include sample data you can try immediately.
+I am currently Chief of Staff to the Global CFO of McKinsey. In my free time, I build machine learning and simulation tools for exploring cricket data. The projects below run in a browser and include sample data you can try immediately. I am also a recovering academic - You can see some projects from my Ph.D. time below.
 
 ### Cricket Workbench
 
@@ -32,7 +32,7 @@ What happens to a dating pool when some participants pause after matching and ot
 
 [Try the simulator](https://omkarb1604.github.io/public-dating-pool-dynamics/) · [Code and model assumptions](https://github.com/omkarb1604/public-dating-pool-dynamics)
 
-## Other misc stuff
+## Other selected misc stuff
 
 - [Batting and bowling](https://github.com/omkarb1604/misc-analysis#batting-and-bowling) — Babar and Rohit in T20Is (2016–2021), Triple Slash batting metrics (March 2022), and Jitesh Sharma’s IPL scouting report (April 2023).
 - [Cricket calendars and national teams](https://github.com/omkarb1604/misc-analysis#cricket-calendars-and-national-teams) — A proposed cricket calendar (July 2023) and three charts on Pakistan cricket (September 2024 archive).
