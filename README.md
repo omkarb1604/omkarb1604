@@ -8,6 +8,12 @@ Choose a club and follow its scoring over six overs, compare auction spending by
 
 [Try Cricket Workbench](https://omkarb1604.github.io/cricket-workbench/) · [Architecture walkthrough](https://omkarb1604.github.io/cricket-workbench/workflow.html)
 
+### T20 Squad Lab
+
+Build a synthetic T20 XI from 22 real player profiles and swap a batter or bowler at the same workload. See how the change affects boundary frequency, wicket rate, dot-ball share and the model’s estimate of season wins.
+
+[Explore the squad simulator and model evaluations](https://github.com/omkarb1604/t20-squad-lab)
+
 ### Epidural resting-state EEG analysis in mice
 
 Switch channels in a synthetic mouse EEG recording and watch the dominant frequency move from 8 to 38 Hz. Open your own EDF recording to inspect its voltage trace, frequency spectrum and band powers. The project draws on my work with the Canal Lab studying cortical oscillations and seizure activity in mice.
