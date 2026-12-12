@@ -12,7 +12,7 @@ Choose a club and follow its scoring over six overs, compare auction spending by
 
 Build a synthetic T20 XI from 22 real player profiles and swap a batter or bowler at the same workload. See how the change affects boundary frequency, wicket rate, dot-ball share and the model’s estimate of season wins.
 
-[Explore the squad simulator and model evaluations](https://github.com/omkarb1604/t20-squad-lab)
+[Try the live squad simulator](https://4p3ts9yqcpkqxpfpy8xwhk.streamlit.app/) · [Code and model evaluations](https://github.com/omkarb1604/t20-squad-lab)
 
 ### Epidural resting-state EEG analysis in mice
 
