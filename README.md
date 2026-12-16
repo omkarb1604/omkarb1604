@@ -40,6 +40,7 @@ What happens to a dating pool when some participants pause after matching and ot
 
 ## Selected writing and research
 
+- [The IPL Has Competition. That's Good.](https://omkarbhatavdekar.wixsite.com/omkar-bhatavdekar/post/the-ipl-has-competition-that-s-good) — What would it take to get you to play the IPL?
 - [Fielding Independent Wicket Share (FIWS)](https://omkarbhatavdekar.wixsite.com/omkar-bhatavdekar/post/fielding-independent-bowling) — What changes when a bowler keeps taking wickets but starts taking them differently?
 - [Performance and Opportunity in Women’s Cricket](https://github.com/omkarb1604/omkarb1604/blob/main/writing/womens-cricket.md) — What do fans miss when they judge an all-rounder by how often they see her play?
 - [Catch-22 of the Polgar Sisters](https://github.com/omkarb1604/omkarb1604/blob/main/writing/polgar-sisters.md) — Who gets the chance to play the opponents who can improve their rating?
