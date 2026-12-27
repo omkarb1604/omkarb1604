@@ -6,7 +6,7 @@ I am currently Chief of Staff to the Global CFO of McKinsey. In my free time, I 
 
 I have built a natural language front door based on multiple cricket data sources that I have compiled. This is based on dummy data to explain architecture and design. Real product currently used for personal use only (public release of the product consumed all my token budget in 1 week :( )
 
-[Try Cricket Workbench](https://omkarb1604.github.io/cricket-workbench/) · [Architecture walkthrough](https://omkarb1604.github.io/cricket-workbench/workflow.html)
+[Try Cricket Workbench](https://omkarb1604.github.io/cricket-workbench/) · [Architecture walkthrough](https://omkarb1604.github.io/cricket-workbench/workflow.html) · [Headless workbench](https://github.com/omkarb1604/CricBench)
 
 ### The price of a squad
 
